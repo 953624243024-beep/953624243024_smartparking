@@ -1,0 +1,2 @@
+The Smart Parking System is a technology-based solution designed to manage parking spaces efficiently. 
+It helps users identify available parking slots, reduces the time spent searching for parking, and improves parking space utilization.
